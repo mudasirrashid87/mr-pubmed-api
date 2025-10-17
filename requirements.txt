@@ -1,0 +1,7 @@
+fastapi
+uvicorn[standard]
+httpx
+lxml
+python-docx
+pydantic
+openai
